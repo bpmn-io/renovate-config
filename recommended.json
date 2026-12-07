@@ -4,7 +4,8 @@
     "config:js-lib",
     ":preserveSemverRanges",
     ":disableDependencyDashboard",
-    "replacements:all"
+    "replacements:all",
+    "helpers:pinGitHubActionDigests"
   ],
   "labels": ["dependencies"],
   "automerge": true,
