@@ -152,6 +152,12 @@
       "replacementVersion": "9.0.0"
     },
     {
+      "description": "Hold HashiCorp actions until HashiCorp confirms release key rotation, cf. https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["hashicorp/**"],
+      "enabled": false
+    },
+    {
       "description": "Never automerge majors (must stay last)",
       "matchUpdateTypes": ["major"],
       "automerge": false
