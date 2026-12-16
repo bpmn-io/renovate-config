@@ -8,9 +8,7 @@
     "helpers:pinGitHubActionDigests"
   ],
   "labels": ["dependencies"],
-  "automerge": true,
-  "automergeType": "branch",
-  "automergeSchedule": "after 10pm and before 5:00am",
+  "automerge": false,
   "packageRules": [
     {
       "matchPackageNames": [
@@ -156,11 +154,6 @@
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["hashicorp/**"],
       "enabled": false
-    },
-    {
-      "description": "Never automerge majors (must stay last)",
-      "matchUpdateTypes": ["major"],
-      "automerge": false
     }
   ],
   "minimumReleaseAge": "8 days",
