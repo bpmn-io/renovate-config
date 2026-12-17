@@ -106,6 +106,19 @@
       "schedule": "at any time"
     },
     {
+      "description": "bpmn-io/actions: keep the GitHub actions release age",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["bpmn-io/actions"],
+      "minimumReleaseAge": "8 days"
+    },
+    {
+      "description": "bpmn-io/actions: automerge non-major updates",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["bpmn-io/actions"],
+      "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
+      "automerge": true
+    },
+    {
       "matchManagers": ["github-actions"],
       "semanticCommitType": "ci"
     },
